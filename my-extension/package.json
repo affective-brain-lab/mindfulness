@@ -11,19 +11,19 @@
     "format": "prettier --write --ignore-unknown \"{config,public,src}/**/*.{html,css,js,ts,json}\""
   },
   "devDependencies": {
-    "adm-zip": "^0.5.10",
-    "copy-webpack-plugin": "^10.2.4",
+    "adm-zip": "^0.6.1",
+    "copy-webpack-plugin": "^14.0.0",
     "css-loader": "^6.7.3",
     "file-loader": "^6.2.0",
     "mini-css-extract-plugin": "^2.7.5",
     "prettier": "^2.8.7",
-    "webpack": "^5.92.0",
+    "webpack": "^5.114.5",
     "webpack-cli": "^4.10.0",
     "webpack-merge": "^5.8.0"
   },
   "dependencies": {
     "@types/chrome": "^0.0.268",
-    "amazon-cognito-identity-js": "^6.2.0",
+    "amazon-cognito-identity-js": "^6.3.22",
     "ts-loader": "^9.5.1",
     "typescript": "^5.4.5"
   },
